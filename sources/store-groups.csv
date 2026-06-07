@@ -1,0 +1,11 @@
+store_id,region,district,store_group,climate_zone,volume_tier
+121,South,Atlanta North,Sunbelt,Humid Subtropical,A
+208,Southeast,Orlando East,Sunbelt,Humid Subtropical,A
+337,Northeast,Boston West,Northeast Seasonal,Cold Winter,B
+449,West,Phoenix Central,High Patio Demand,Hot Dry,A
+512,Central,Dallas Pro,Pro Heavy,Hot Humid,A
+684,Midwest,Chicago South,Urban Compact,Cold Winter,B
+736,West,Denver Metro,Urban Compact,Mountain Dry,B
+802,Southeast,Charlotte South,Sunbelt,Humid Subtropical,A
+915,Northeast,New Jersey Shore,Northeast Seasonal,Coastal Seasonal,B
+1044,West,San Diego Inland,High Patio Demand,Mediterranean,A

@@ -1,0 +1,8 @@
+promo_id,promo_name,start_date,end_date,class,subclass,discount_type,planned_lift_pct,vendor_funded
+SPR-BF-26,Spring Black Friday Outdoor Event,2026-03-12,2026-03-25,Patio,Conversation Sets,Percent Off,18,Yes
+SPR-BF-26,Spring Black Friday Outdoor Event,2026-03-12,2026-03-25,Grills,Gas Grills,Dollar Off,22,Partial
+MULCH-5FOR10,Early Spring Mulch Bulk Buy,2026-03-05,2026-03-18,Soil & Mulch,Bagged Soil,Multi-Buy,35,No
+GARDEN-START,Seed and Soil Starter Event,2026-03-19,2026-04-01,Soil & Mulch,Bagged Soil,Percent Off,20,Yes
+PATIO-MEM,Memorial Day Patio Preview,2026-05-14,2026-05-27,Patio,Dining Sets,Percent Off,25,Yes
+GRILL-ATTACH,Grill Attachment Bundle,2026-03-12,2026-04-08,Grills,Grill Accessories,Bundle,30,Yes
+SHADE-SUN,Sunbelt Shade Event,2026-03-19,2026-04-15,Patio,Umbrellas,Dollar Off,28,Partial

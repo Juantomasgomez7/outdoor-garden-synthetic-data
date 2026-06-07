@@ -1,0 +1,595 @@
+store_id,region,district,class,subclass,sku,week_ending,units,sales,cost,on_hand,on_order
+121,South,Atlanta North,Patio,Conversation Sets,PC-4401,2025-03-08,3,2397.0,1557.0,6,24
+121,South,Atlanta North,Patio,Conversation Sets,PC-4401,2025-03-15,4,3196.0,2076.0,7,0
+121,South,Atlanta North,Patio,Conversation Sets,PC-4401,2025-03-22,6,4794.0,3114.0,14,24
+121,South,Atlanta North,Patio,Conversation Sets,PC-4401,2025-03-29,7,5593.0,3633.0,16,24
+121,South,Atlanta North,Patio,Conversation Sets,PC-4401,2025-04-05,8,6392.0,4152.0,10,12
+121,South,Atlanta North,Patio,Conversation Sets,PC-4401,2025-04-12,7,5593.0,3633.0,10,0
+121,South,Atlanta North,Patio,Conversation Sets,PC-4401,2025-04-19,9,7191.0,4671.0,18,12
+121,South,Atlanta North,Patio,Conversation Sets,PC-4401,2025-04-26,9,7191.0,4671.0,15,12
+121,South,Atlanta North,Patio,Conversation Sets,PC-4401,2025-05-03,8,6392.0,4152.0,13,12
+121,South,Atlanta North,Patio,Dining Sets,PC-2200,2025-03-08,2,1198.0,802.0,4,8
+121,South,Atlanta North,Patio,Dining Sets,PC-2200,2025-03-15,2,1198.0,802.0,4,0
+121,South,Atlanta North,Patio,Dining Sets,PC-2200,2025-03-22,2,1198.0,802.0,4,8
+121,South,Atlanta North,Patio,Dining Sets,PC-2200,2025-03-29,5,2995.0,2005.0,10,8
+121,South,Atlanta North,Patio,Dining Sets,PC-2200,2025-04-05,5,2995.0,2005.0,8,16
+121,South,Atlanta North,Patio,Dining Sets,PC-2200,2025-04-12,4,2396.0,1604.0,8,16
+121,South,Atlanta North,Patio,Dining Sets,PC-2200,2025-04-19,6,3594.0,2406.0,10,16
+121,South,Atlanta North,Patio,Dining Sets,PC-2200,2025-04-26,5,2995.0,2005.0,11,8
+121,South,Atlanta North,Patio,Dining Sets,PC-2200,2025-05-03,4,2396.0,1604.0,8,16
+121,South,Atlanta North,Grills,Gas Grills,GF-3100,2025-03-08,7,3493.0,2443.0,8,40
+121,South,Atlanta North,Grills,Gas Grills,GF-3100,2025-03-15,8,3992.0,2792.0,18,40
+121,South,Atlanta North,Grills,Gas Grills,GF-3100,2025-03-22,8,3992.0,2792.0,20,0
+121,South,Atlanta North,Grills,Gas Grills,GF-3100,2025-03-29,12,5988.0,4188.0,13,40
+121,South,Atlanta North,Grills,Gas Grills,GF-3100,2025-04-05,11,5489.0,3839.0,14,40
+121,South,Atlanta North,Grills,Gas Grills,GF-3100,2025-04-12,13,6487.0,4537.0,21,0
+121,South,Atlanta North,Grills,Gas Grills,GF-3100,2025-04-19,12,5988.0,4188.0,23,40
+121,South,Atlanta North,Grills,Gas Grills,GF-3100,2025-04-26,13,6487.0,4537.0,18,0
+121,South,Atlanta North,Grills,Gas Grills,GF-3100,2025-05-03,14,6986.0,4886.0,15,20
+121,South,Atlanta North,Grills,Grill Accessories,GF-ACC-22,2025-03-08,25,747.5,374.0,50,0
+121,South,Atlanta North,Grills,Grill Accessories,GF-ACC-22,2025-03-15,33,986.7,493.68,46,0
+121,South,Atlanta North,Grills,Grill Accessories,GF-ACC-22,2025-03-22,45,1345.5,673.2,79,160
+121,South,Atlanta North,Grills,Grill Accessories,GF-ACC-22,2025-03-29,47,1405.3,703.12,56,0
+121,South,Atlanta North,Grills,Grill Accessories,GF-ACC-22,2025-04-05,50,1495.0,748.0,96,0
+121,South,Atlanta North,Grills,Grill Accessories,GF-ACC-22,2025-04-12,52,1554.8,777.92,94,160
+121,South,Atlanta North,Grills,Grill Accessories,GF-ACC-22,2025-04-19,56,1674.4,837.76,128,160
+121,South,Atlanta North,Grills,Grill Accessories,GF-ACC-22,2025-04-26,76,2272.4,1136.96,114,0
+121,South,Atlanta North,Grills,Grill Accessories,GF-ACC-22,2025-05-03,62,1853.8,927.52,116,160
+121,South,Atlanta North,Live Goods,Planters,EG-PL-18,2025-03-08,16,799.84,447.84,23,88
+121,South,Atlanta North,Live Goods,Planters,EG-PL-18,2025-03-15,17,849.83,475.83,23,44
+121,South,Atlanta North,Live Goods,Planters,EG-PL-18,2025-03-22,20,999.8,559.8,42,0
+121,South,Atlanta North,Live Goods,Planters,EG-PL-18,2025-03-29,28,1399.72,783.72,45,88
+121,South,Atlanta North,Live Goods,Planters,EG-PL-18,2025-04-05,37,1849.63,1035.63,54,88
+121,South,Atlanta North,Live Goods,Planters,EG-PL-18,2025-04-12,38,1899.62,1063.62,80,88
+121,South,Atlanta North,Live Goods,Planters,EG-PL-18,2025-04-19,42,2099.58,1175.58,55,44
+121,South,Atlanta North,Live Goods,Planters,EG-PL-18,2025-04-26,46,2299.54,1287.54,73,88
+121,South,Atlanta North,Live Goods,Planters,EG-PL-18,2025-05-03,35,1749.65,979.65,51,0
+121,South,Atlanta North,Live Goods,Planters,EG-PL-12,2025-03-08,15,374.85,202.5,28,60
+121,South,Atlanta North,Live Goods,Planters,EG-PL-12,2025-03-15,18,449.82,243.0,19,120
+121,South,Atlanta North,Live Goods,Planters,EG-PL-12,2025-03-22,22,549.78,297.0,44,120
+121,South,Atlanta North,Live Goods,Planters,EG-PL-12,2025-03-29,27,674.73,364.5,36,120
+121,South,Atlanta North,Live Goods,Planters,EG-PL-12,2025-04-05,29,724.71,391.5,46,60
+121,South,Atlanta North,Live Goods,Planters,EG-PL-12,2025-04-12,34,849.66,459.0,72,60
+121,South,Atlanta North,Live Goods,Planters,EG-PL-12,2025-04-19,43,1074.57,580.5,68,120
+121,South,Atlanta North,Live Goods,Planters,EG-PL-12,2025-04-26,39,974.61,526.5,67,120
+121,South,Atlanta North,Live Goods,Planters,EG-PL-12,2025-05-03,32,799.68,432.0,45,60
+121,South,Atlanta North,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-08,73,583.27,408.07,109,480
+121,South,Atlanta North,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-15,101,806.99,564.59,220,240
+121,South,Atlanta North,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-22,91,727.09,508.69,194,480
+121,South,Atlanta North,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-29,117,934.83,654.03,270,240
+121,South,Atlanta North,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-05,116,926.84,648.44,137,0
+121,South,Atlanta North,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-12,153,1222.47,855.27,297,480
+121,South,Atlanta North,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-19,170,1358.3,950.3,306,0
+121,South,Atlanta North,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-26,172,1374.28,961.48,342,0
+121,South,Atlanta North,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-05-03,175,1398.25,978.25,175,0
+121,South,Atlanta North,Patio,Umbrellas,SP-UM-09,2025-03-08,10,1199.0,700.0,24,0
+121,South,Atlanta North,Patio,Umbrellas,SP-UM-09,2025-03-15,12,1438.8,840.0,13,32
+121,South,Atlanta North,Patio,Umbrellas,SP-UM-09,2025-03-22,14,1678.6,980.0,18,0
+121,South,Atlanta North,Patio,Umbrellas,SP-UM-09,2025-03-29,17,2038.3,1190.0,21,32
+121,South,Atlanta North,Patio,Umbrellas,SP-UM-09,2025-04-05,24,2877.6,1680.0,45,0
+121,South,Atlanta North,Patio,Umbrellas,SP-UM-09,2025-04-12,21,2517.9,1470.0,47,32
+121,South,Atlanta North,Patio,Umbrellas,SP-UM-09,2025-04-19,26,3117.4,1820.0,45,32
+121,South,Atlanta North,Patio,Umbrellas,SP-UM-09,2025-04-26,24,2877.6,1680.0,56,0
+121,South,Atlanta North,Patio,Umbrellas,SP-UM-09,2025-05-03,23,2757.7,1610.0,47,64
+208,Southeast,Orlando East,Patio,Conversation Sets,PC-4401,2025-03-08,4,3196.0,2076.0,8,24
+208,Southeast,Orlando East,Patio,Conversation Sets,PC-4401,2025-03-15,4,3196.0,2076.0,9,0
+208,Southeast,Orlando East,Patio,Conversation Sets,PC-4401,2025-03-22,5,3995.0,2595.0,11,0
+208,Southeast,Orlando East,Patio,Conversation Sets,PC-4401,2025-03-29,7,5593.0,3633.0,10,24
+208,Southeast,Orlando East,Patio,Conversation Sets,PC-4401,2025-04-05,7,5593.0,3633.0,10,12
+208,Southeast,Orlando East,Patio,Conversation Sets,PC-4401,2025-04-12,9,7191.0,4671.0,16,0
+208,Southeast,Orlando East,Patio,Conversation Sets,PC-4401,2025-04-19,11,8789.0,5709.0,19,24
+208,Southeast,Orlando East,Patio,Conversation Sets,PC-4401,2025-04-26,8,6392.0,4152.0,17,24
+208,Southeast,Orlando East,Patio,Conversation Sets,PC-4401,2025-05-03,9,7191.0,4671.0,14,12
+208,Southeast,Orlando East,Patio,Dining Sets,PC-2200,2025-03-08,2,1198.0,802.0,4,8
+208,Southeast,Orlando East,Patio,Dining Sets,PC-2200,2025-03-15,2,1198.0,802.0,2,0
+208,Southeast,Orlando East,Patio,Dining Sets,PC-2200,2025-03-22,3,1797.0,1203.0,5,16
+208,Southeast,Orlando East,Patio,Dining Sets,PC-2200,2025-03-29,3,1797.0,1203.0,4,0
+208,Southeast,Orlando East,Patio,Dining Sets,PC-2200,2025-04-05,5,2995.0,2005.0,9,8
+208,Southeast,Orlando East,Patio,Dining Sets,PC-2200,2025-04-12,4,2396.0,1604.0,7,16
+208,Southeast,Orlando East,Patio,Dining Sets,PC-2200,2025-04-19,6,3594.0,2406.0,7,16
+208,Southeast,Orlando East,Patio,Dining Sets,PC-2200,2025-04-26,5,2995.0,2005.0,8,0
+208,Southeast,Orlando East,Patio,Dining Sets,PC-2200,2025-05-03,6,3594.0,2406.0,14,0
+208,Southeast,Orlando East,Grills,Gas Grills,GF-3100,2025-03-08,7,3493.0,2443.0,14,0
+208,Southeast,Orlando East,Grills,Gas Grills,GF-3100,2025-03-15,8,3992.0,2792.0,18,0
+208,Southeast,Orlando East,Grills,Gas Grills,GF-3100,2025-03-22,10,4990.0,3490.0,20,0
+208,Southeast,Orlando East,Grills,Gas Grills,GF-3100,2025-03-29,11,5489.0,3839.0,22,0
+208,Southeast,Orlando East,Grills,Gas Grills,GF-3100,2025-04-05,11,5489.0,3839.0,27,20
+208,Southeast,Orlando East,Grills,Gas Grills,GF-3100,2025-04-12,12,5988.0,4188.0,23,40
+208,Southeast,Orlando East,Grills,Gas Grills,GF-3100,2025-04-19,17,8483.0,5933.0,39,0
+208,Southeast,Orlando East,Grills,Gas Grills,GF-3100,2025-04-26,17,8483.0,5933.0,41,20
+208,Southeast,Orlando East,Grills,Gas Grills,GF-3100,2025-05-03,11,5489.0,3839.0,14,40
+208,Southeast,Orlando East,Grills,Grill Accessories,GF-ACC-22,2025-03-08,30,897.0,448.8,49,160
+208,Southeast,Orlando East,Grills,Grill Accessories,GF-ACC-22,2025-03-15,46,1375.4,688.16,50,80
+208,Southeast,Orlando East,Grills,Grill Accessories,GF-ACC-22,2025-03-22,46,1375.4,688.16,84,80
+208,Southeast,Orlando East,Grills,Grill Accessories,GF-ACC-22,2025-03-29,52,1554.8,777.92,65,80
+208,Southeast,Orlando East,Grills,Grill Accessories,GF-ACC-22,2025-04-05,55,1644.5,822.8,136,80
+208,Southeast,Orlando East,Grills,Grill Accessories,GF-ACC-22,2025-04-12,82,2451.8,1226.72,155,160
+208,Southeast,Orlando East,Grills,Grill Accessories,GF-ACC-22,2025-04-19,90,2691.0,1346.4,197,160
+208,Southeast,Orlando East,Grills,Grill Accessories,GF-ACC-22,2025-04-26,61,1823.9,912.56,140,160
+208,Southeast,Orlando East,Grills,Grill Accessories,GF-ACC-22,2025-05-03,56,1674.4,837.76,136,160
+208,Southeast,Orlando East,Live Goods,Planters,EG-PL-18,2025-03-08,13,649.87,363.87,18,88
+208,Southeast,Orlando East,Live Goods,Planters,EG-PL-18,2025-03-15,15,749.85,419.85,18,88
+208,Southeast,Orlando East,Live Goods,Planters,EG-PL-18,2025-03-22,22,1099.78,615.78,50,44
+208,Southeast,Orlando East,Live Goods,Planters,EG-PL-18,2025-03-29,22,1099.78,615.78,34,88
+208,Southeast,Orlando East,Live Goods,Planters,EG-PL-18,2025-04-05,34,1699.66,951.66,39,88
+208,Southeast,Orlando East,Live Goods,Planters,EG-PL-18,2025-04-12,34,1699.66,951.66,52,44
+208,Southeast,Orlando East,Live Goods,Planters,EG-PL-18,2025-04-19,45,2249.55,1259.55,66,0
+208,Southeast,Orlando East,Live Goods,Planters,EG-PL-18,2025-04-26,33,1649.67,923.67,69,44
+208,Southeast,Orlando East,Live Goods,Planters,EG-PL-18,2025-05-03,33,1649.67,923.67,67,0
+208,Southeast,Orlando East,Live Goods,Planters,EG-PL-12,2025-03-08,19,474.81,256.5,20,60
+208,Southeast,Orlando East,Live Goods,Planters,EG-PL-12,2025-03-15,22,549.78,297.0,45,60
+208,Southeast,Orlando East,Live Goods,Planters,EG-PL-12,2025-03-22,24,599.76,324.0,45,0
+208,Southeast,Orlando East,Live Goods,Planters,EG-PL-12,2025-03-29,29,724.71,391.5,37,0
+208,Southeast,Orlando East,Live Goods,Planters,EG-PL-12,2025-04-05,33,824.67,445.5,82,120
+208,Southeast,Orlando East,Live Goods,Planters,EG-PL-12,2025-04-12,38,949.62,513.0,54,120
+208,Southeast,Orlando East,Live Goods,Planters,EG-PL-12,2025-04-19,50,1249.5,675.0,74,60
+208,Southeast,Orlando East,Live Goods,Planters,EG-PL-12,2025-04-26,33,824.67,445.5,61,60
+208,Southeast,Orlando East,Live Goods,Planters,EG-PL-12,2025-05-03,42,1049.58,567.0,98,0
+208,Southeast,Orlando East,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-08,78,623.22,436.02,98,480
+208,Southeast,Orlando East,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-15,115,918.85,642.85,147,240
+208,Southeast,Orlando East,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-22,106,846.94,592.54,251,480
+208,Southeast,Orlando East,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-29,169,1350.31,944.71,197,240
+208,Southeast,Orlando East,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-05,147,1174.53,821.73,161,480
+208,Southeast,Orlando East,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-12,188,1502.12,1050.92,280,240
+208,Southeast,Orlando East,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-19,168,1342.32,939.12,403,480
+208,Southeast,Orlando East,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-26,196,1566.04,1095.64,311,480
+208,Southeast,Orlando East,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-05-03,148,1182.52,827.32,307,240
+208,Southeast,Orlando East,Patio,Umbrellas,SP-UM-09,2025-03-08,12,1438.8,840.0,23,64
+208,Southeast,Orlando East,Patio,Umbrellas,SP-UM-09,2025-03-15,13,1558.7,910.0,25,0
+208,Southeast,Orlando East,Patio,Umbrellas,SP-UM-09,2025-03-22,15,1798.5,1050.0,36,64
+208,Southeast,Orlando East,Patio,Umbrellas,SP-UM-09,2025-03-29,19,2278.1,1330.0,44,0
+208,Southeast,Orlando East,Patio,Umbrellas,SP-UM-09,2025-04-05,21,2517.9,1470.0,40,0
+208,Southeast,Orlando East,Patio,Umbrellas,SP-UM-09,2025-04-12,32,3836.8,2240.0,79,0
+208,Southeast,Orlando East,Patio,Umbrellas,SP-UM-09,2025-04-19,25,2997.5,1750.0,56,32
+208,Southeast,Orlando East,Patio,Umbrellas,SP-UM-09,2025-04-26,30,3597.0,2100.0,66,0
+208,Southeast,Orlando East,Patio,Umbrellas,SP-UM-09,2025-05-03,28,3357.2,1960.0,34,32
+337,Northeast,Boston West,Patio,Dining Sets,PC-2200,2025-03-08,1,599.0,401.0,1,16
+337,Northeast,Boston West,Patio,Dining Sets,PC-2200,2025-03-15,1,599.0,401.0,2,8
+337,Northeast,Boston West,Patio,Dining Sets,PC-2200,2025-03-22,2,1198.0,802.0,4,16
+337,Northeast,Boston West,Patio,Dining Sets,PC-2200,2025-03-29,2,1198.0,802.0,4,0
+337,Northeast,Boston West,Patio,Dining Sets,PC-2200,2025-04-05,3,1797.0,1203.0,4,16
+337,Northeast,Boston West,Patio,Dining Sets,PC-2200,2025-04-12,5,2995.0,2005.0,6,0
+337,Northeast,Boston West,Patio,Dining Sets,PC-2200,2025-04-19,6,3594.0,2406.0,10,16
+337,Northeast,Boston West,Patio,Dining Sets,PC-2200,2025-04-26,5,2995.0,2005.0,5,8
+337,Northeast,Boston West,Patio,Dining Sets,PC-2200,2025-05-03,7,4193.0,2807.0,14,16
+337,Northeast,Boston West,Grills,Gas Grills,GF-3100,2025-03-08,7,3493.0,2443.0,11,0
+337,Northeast,Boston West,Grills,Gas Grills,GF-3100,2025-03-15,9,4491.0,3141.0,13,40
+337,Northeast,Boston West,Grills,Gas Grills,GF-3100,2025-03-22,9,4491.0,3141.0,21,40
+337,Northeast,Boston West,Grills,Gas Grills,GF-3100,2025-03-29,12,5988.0,4188.0,27,40
+337,Northeast,Boston West,Grills,Gas Grills,GF-3100,2025-04-05,13,6487.0,4537.0,16,40
+337,Northeast,Boston West,Grills,Gas Grills,GF-3100,2025-04-12,12,5988.0,4188.0,14,40
+337,Northeast,Boston West,Grills,Gas Grills,GF-3100,2025-04-19,13,6487.0,4537.0,15,40
+337,Northeast,Boston West,Grills,Gas Grills,GF-3100,2025-04-26,15,7485.0,5235.0,35,40
+337,Northeast,Boston West,Grills,Gas Grills,GF-3100,2025-05-03,12,5988.0,4188.0,24,40
+337,Northeast,Boston West,Grills,Grill Accessories,GF-ACC-22,2025-03-08,26,777.4,388.96,48,0
+337,Northeast,Boston West,Grills,Grill Accessories,GF-ACC-22,2025-03-15,31,926.9,463.76,33,80
+337,Northeast,Boston West,Grills,Grill Accessories,GF-ACC-22,2025-03-22,32,956.8,478.72,34,80
+337,Northeast,Boston West,Grills,Grill Accessories,GF-ACC-22,2025-03-29,39,1166.1,583.44,54,160
+337,Northeast,Boston West,Grills,Grill Accessories,GF-ACC-22,2025-04-05,45,1345.5,673.2,105,0
+337,Northeast,Boston West,Grills,Grill Accessories,GF-ACC-22,2025-04-12,48,1435.2,718.08,82,160
+337,Northeast,Boston West,Grills,Grill Accessories,GF-ACC-22,2025-04-19,59,1764.1,882.64,78,80
+337,Northeast,Boston West,Grills,Grill Accessories,GF-ACC-22,2025-04-26,57,1704.3,852.72,72,160
+337,Northeast,Boston West,Grills,Grill Accessories,GF-ACC-22,2025-05-03,56,1674.4,837.76,135,0
+337,Northeast,Boston West,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-08,45,359.55,251.55,60,480
+337,Northeast,Boston West,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-15,62,495.38,346.58,119,240
+337,Northeast,Boston West,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-22,62,495.38,346.58,148,480
+337,Northeast,Boston West,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-29,78,623.22,436.02,178,0
+337,Northeast,Boston West,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-05,82,655.18,458.38,83,480
+337,Northeast,Boston West,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-12,98,783.02,547.82,156,480
+337,Northeast,Boston West,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-19,112,894.88,626.08,225,480
+337,Northeast,Boston West,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-26,103,822.97,575.77,145,240
+337,Northeast,Boston West,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-05-03,116,926.84,648.44,126,0
+337,Northeast,Boston West,Soil & Mulch,Bagged Soil,TS-MULCH-2CF,2025-03-08,136,474.64,326.4,317,600
+337,Northeast,Boston West,Soil & Mulch,Bagged Soil,TS-MULCH-2CF,2025-03-15,158,551.42,379.2,211,0
+337,Northeast,Boston West,Soil & Mulch,Bagged Soil,TS-MULCH-2CF,2025-03-22,168,586.32,403.2,219,0
+337,Northeast,Boston West,Soil & Mulch,Bagged Soil,TS-MULCH-2CF,2025-03-29,172,600.28,412.8,303,0
+337,Northeast,Boston West,Soil & Mulch,Bagged Soil,TS-MULCH-2CF,2025-04-05,317,1106.33,760.8,612,0
+337,Northeast,Boston West,Soil & Mulch,Bagged Soil,TS-MULCH-2CF,2025-04-12,230,802.7,552.0,505,1200
+337,Northeast,Boston West,Soil & Mulch,Bagged Soil,TS-MULCH-2CF,2025-04-19,292,1019.08,700.8,562,600
+337,Northeast,Boston West,Soil & Mulch,Bagged Soil,TS-MULCH-2CF,2025-04-26,256,893.44,614.4,464,0
+337,Northeast,Boston West,Soil & Mulch,Bagged Soil,TS-MULCH-2CF,2025-05-03,236,823.64,566.4,243,1200
+337,Northeast,Boston West,Live Goods,Planters,EG-PL-18,2025-03-08,12,599.88,335.88,12,0
+337,Northeast,Boston West,Live Goods,Planters,EG-PL-18,2025-03-15,14,699.86,391.86,28,44
+337,Northeast,Boston West,Live Goods,Planters,EG-PL-18,2025-03-22,15,749.85,419.85,26,44
+337,Northeast,Boston West,Live Goods,Planters,EG-PL-18,2025-03-29,21,1049.79,587.79,29,44
+337,Northeast,Boston West,Live Goods,Planters,EG-PL-18,2025-04-05,23,1149.77,643.77,51,88
+337,Northeast,Boston West,Live Goods,Planters,EG-PL-18,2025-04-12,24,1199.76,671.76,44,0
+337,Northeast,Boston West,Live Goods,Planters,EG-PL-18,2025-04-19,28,1399.72,783.72,29,0
+337,Northeast,Boston West,Live Goods,Planters,EG-PL-18,2025-04-26,26,1299.74,727.74,26,0
+337,Northeast,Boston West,Live Goods,Planters,EG-PL-18,2025-05-03,28,1399.72,783.72,59,88
+449,West,Phoenix Central,Patio,Conversation Sets,PC-4401,2025-03-08,4,3196.0,2076.0,4,0
+449,West,Phoenix Central,Patio,Conversation Sets,PC-4401,2025-03-15,4,3196.0,2076.0,9,12
+449,West,Phoenix Central,Patio,Conversation Sets,PC-4401,2025-03-22,6,4794.0,3114.0,12,12
+449,West,Phoenix Central,Patio,Conversation Sets,PC-4401,2025-03-29,5,3995.0,2595.0,7,12
+449,West,Phoenix Central,Patio,Conversation Sets,PC-4401,2025-04-05,7,5593.0,3633.0,8,24
+449,West,Phoenix Central,Patio,Conversation Sets,PC-4401,2025-04-12,9,7191.0,4671.0,10,12
+449,West,Phoenix Central,Patio,Conversation Sets,PC-4401,2025-04-19,8,6392.0,4152.0,12,0
+449,West,Phoenix Central,Patio,Conversation Sets,PC-4401,2025-04-26,9,7191.0,4671.0,13,0
+449,West,Phoenix Central,Patio,Conversation Sets,PC-4401,2025-05-03,7,5593.0,3633.0,9,24
+449,West,Phoenix Central,Patio,Dining Sets,PC-2200,2025-03-08,4,2396.0,1604.0,10,16
+449,West,Phoenix Central,Patio,Dining Sets,PC-2200,2025-03-15,4,2396.0,1604.0,4,8
+449,West,Phoenix Central,Patio,Dining Sets,PC-2200,2025-03-22,5,2995.0,2005.0,11,16
+449,West,Phoenix Central,Patio,Dining Sets,PC-2200,2025-03-29,6,3594.0,2406.0,15,8
+449,West,Phoenix Central,Patio,Dining Sets,PC-2200,2025-04-05,5,2995.0,2005.0,11,0
+449,West,Phoenix Central,Patio,Dining Sets,PC-2200,2025-04-12,6,3594.0,2406.0,7,16
+449,West,Phoenix Central,Patio,Dining Sets,PC-2200,2025-04-19,7,4193.0,2807.0,12,8
+449,West,Phoenix Central,Patio,Dining Sets,PC-2200,2025-04-26,6,3594.0,2406.0,7,16
+449,West,Phoenix Central,Patio,Dining Sets,PC-2200,2025-05-03,5,2995.0,2005.0,6,8
+449,West,Phoenix Central,Patio,Umbrellas,SP-UM-09,2025-03-08,15,1798.5,1050.0,28,64
+449,West,Phoenix Central,Patio,Umbrellas,SP-UM-09,2025-03-15,15,1798.5,1050.0,36,0
+449,West,Phoenix Central,Patio,Umbrellas,SP-UM-09,2025-03-22,19,2278.1,1330.0,26,0
+449,West,Phoenix Central,Patio,Umbrellas,SP-UM-09,2025-03-29,23,2757.7,1610.0,34,64
+449,West,Phoenix Central,Patio,Umbrellas,SP-UM-09,2025-04-05,23,2757.7,1610.0,25,32
+449,West,Phoenix Central,Patio,Umbrellas,SP-UM-09,2025-04-12,32,3836.8,2240.0,38,64
+449,West,Phoenix Central,Patio,Umbrellas,SP-UM-09,2025-04-19,33,3956.7,2310.0,70,64
+449,West,Phoenix Central,Patio,Umbrellas,SP-UM-09,2025-04-26,26,3117.4,1820.0,46,64
+449,West,Phoenix Central,Patio,Umbrellas,SP-UM-09,2025-05-03,29,3477.1,2030.0,35,0
+449,West,Phoenix Central,Grills,Gas Grills,GF-3100,2025-03-08,6,2994.0,2094.0,13,40
+449,West,Phoenix Central,Grills,Gas Grills,GF-3100,2025-03-15,9,4491.0,3141.0,22,0
+449,West,Phoenix Central,Grills,Gas Grills,GF-3100,2025-03-22,9,4491.0,3141.0,22,20
+449,West,Phoenix Central,Grills,Gas Grills,GF-3100,2025-03-29,10,4990.0,3490.0,24,40
+449,West,Phoenix Central,Grills,Gas Grills,GF-3100,2025-04-05,15,7485.0,5235.0,37,40
+449,West,Phoenix Central,Grills,Gas Grills,GF-3100,2025-04-12,17,8483.0,5933.0,19,40
+449,West,Phoenix Central,Grills,Gas Grills,GF-3100,2025-04-19,19,9481.0,6631.0,42,40
+449,West,Phoenix Central,Grills,Gas Grills,GF-3100,2025-04-26,18,8982.0,6282.0,34,0
+449,West,Phoenix Central,Grills,Gas Grills,GF-3100,2025-05-03,15,7485.0,5235.0,35,40
+449,West,Phoenix Central,Grills,Grill Accessories,GF-ACC-22,2025-03-08,23,687.7,344.08,48,0
+449,West,Phoenix Central,Grills,Grill Accessories,GF-ACC-22,2025-03-15,25,747.5,374.0,52,80
+449,West,Phoenix Central,Grills,Grill Accessories,GF-ACC-22,2025-03-22,33,986.7,493.68,33,0
+449,West,Phoenix Central,Grills,Grill Accessories,GF-ACC-22,2025-03-29,37,1106.3,553.52,53,0
+449,West,Phoenix Central,Grills,Grill Accessories,GF-ACC-22,2025-04-05,36,1076.4,538.56,51,160
+449,West,Phoenix Central,Grills,Grill Accessories,GF-ACC-22,2025-04-12,48,1435.2,718.08,63,160
+449,West,Phoenix Central,Grills,Grill Accessories,GF-ACC-22,2025-04-19,41,1225.9,613.36,68,160
+449,West,Phoenix Central,Grills,Grill Accessories,GF-ACC-22,2025-04-26,48,1435.2,718.08,79,80
+449,West,Phoenix Central,Grills,Grill Accessories,GF-ACC-22,2025-05-03,38,1136.2,568.48,50,80
+449,West,Phoenix Central,Live Goods,Planters,EG-PL-18,2025-03-08,11,549.89,307.89,17,0
+449,West,Phoenix Central,Live Goods,Planters,EG-PL-18,2025-03-15,13,649.87,363.87,15,88
+449,West,Phoenix Central,Live Goods,Planters,EG-PL-18,2025-03-22,17,849.83,475.83,41,0
+449,West,Phoenix Central,Live Goods,Planters,EG-PL-18,2025-03-29,18,899.82,503.82,30,44
+449,West,Phoenix Central,Live Goods,Planters,EG-PL-18,2025-04-05,18,899.82,503.82,18,88
+449,West,Phoenix Central,Live Goods,Planters,EG-PL-18,2025-04-12,18,899.82,503.82,38,88
+449,West,Phoenix Central,Live Goods,Planters,EG-PL-18,2025-04-19,28,1399.72,783.72,41,0
+449,West,Phoenix Central,Live Goods,Planters,EG-PL-18,2025-04-26,21,1049.79,587.79,38,0
+449,West,Phoenix Central,Live Goods,Planters,EG-PL-18,2025-05-03,20,999.8,559.8,31,0
+449,West,Phoenix Central,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-08,52,415.48,290.68,96,240
+449,West,Phoenix Central,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-15,69,551.31,385.71,127,480
+449,West,Phoenix Central,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-22,85,679.15,475.15,126,480
+449,West,Phoenix Central,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-29,103,822.97,575.77,154,0
+449,West,Phoenix Central,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-05,123,982.77,687.57,180,240
+449,West,Phoenix Central,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-12,133,1062.67,743.47,134,240
+449,West,Phoenix Central,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-19,133,1062.67,743.47,259,0
+449,West,Phoenix Central,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-26,141,1126.59,788.19,309,0
+449,West,Phoenix Central,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-05-03,151,1206.49,844.09,309,0
+512,Central,Dallas Pro,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-08,123,982.77,687.57,199,480
+512,Central,Dallas Pro,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-15,133,1062.67,743.47,293,480
+512,Central,Dallas Pro,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-22,178,1422.22,995.02,269,240
+512,Central,Dallas Pro,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-29,169,1350.31,944.71,336,240
+512,Central,Dallas Pro,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-05,184,1470.16,1028.56,405,0
+512,Central,Dallas Pro,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-12,278,2221.22,1554.02,354,240
+512,Central,Dallas Pro,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-19,250,1997.5,1397.5,483,480
+512,Central,Dallas Pro,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-26,254,2029.46,1419.86,357,480
+512,Central,Dallas Pro,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-05-03,260,2077.4,1453.4,420,480
+512,Central,Dallas Pro,Soil & Mulch,Bagged Soil,TS-MULCH-2CF,2025-03-08,244,851.56,585.6,423,0
+512,Central,Dallas Pro,Soil & Mulch,Bagged Soil,TS-MULCH-2CF,2025-03-15,349,1218.01,837.6,584,600
+512,Central,Dallas Pro,Soil & Mulch,Bagged Soil,TS-MULCH-2CF,2025-03-22,317,1106.33,760.8,524,0
+512,Central,Dallas Pro,Soil & Mulch,Bagged Soil,TS-MULCH-2CF,2025-03-29,407,1420.43,976.8,500,600
+512,Central,Dallas Pro,Soil & Mulch,Bagged Soil,TS-MULCH-2CF,2025-04-05,487,1699.63,1168.8,676,0
+512,Central,Dallas Pro,Soil & Mulch,Bagged Soil,TS-MULCH-2CF,2025-04-12,590,2059.1,1416.0,1318,0
+512,Central,Dallas Pro,Soil & Mulch,Bagged Soil,TS-MULCH-2CF,2025-04-19,671,2341.79,1610.4,1011,0
+512,Central,Dallas Pro,Soil & Mulch,Bagged Soil,TS-MULCH-2CF,2025-04-26,724,2526.76,1737.6,1350,600
+512,Central,Dallas Pro,Soil & Mulch,Bagged Soil,TS-MULCH-2CF,2025-05-03,461,1608.89,1106.4,1094,0
+512,Central,Dallas Pro,Grills,Gas Grills,GF-3100,2025-03-08,3,1497.0,1047.0,7,0
+512,Central,Dallas Pro,Grills,Gas Grills,GF-3100,2025-03-15,5,2495.0,1745.0,9,40
+512,Central,Dallas Pro,Grills,Gas Grills,GF-3100,2025-03-22,7,3493.0,2443.0,9,40
+512,Central,Dallas Pro,Grills,Gas Grills,GF-3100,2025-03-29,6,2994.0,2094.0,9,20
+512,Central,Dallas Pro,Grills,Gas Grills,GF-3100,2025-04-05,9,4491.0,3141.0,17,0
+512,Central,Dallas Pro,Grills,Gas Grills,GF-3100,2025-04-12,8,3992.0,2792.0,10,0
+512,Central,Dallas Pro,Grills,Gas Grills,GF-3100,2025-04-19,13,6487.0,4537.0,17,0
+512,Central,Dallas Pro,Grills,Gas Grills,GF-3100,2025-04-26,10,4990.0,3490.0,22,40
+512,Central,Dallas Pro,Grills,Gas Grills,GF-3100,2025-05-03,10,4990.0,3490.0,20,40
+512,Central,Dallas Pro,Grills,Grill Accessories,GF-ACC-22,2025-03-08,17,508.3,254.32,30,0
+512,Central,Dallas Pro,Grills,Grill Accessories,GF-ACC-22,2025-03-15,21,627.9,314.16,26,80
+512,Central,Dallas Pro,Grills,Grill Accessories,GF-ACC-22,2025-03-22,30,897.0,448.8,51,80
+512,Central,Dallas Pro,Grills,Grill Accessories,GF-ACC-22,2025-03-29,25,747.5,374.0,32,80
+512,Central,Dallas Pro,Grills,Grill Accessories,GF-ACC-22,2025-04-05,36,1076.4,538.56,84,80
+512,Central,Dallas Pro,Grills,Grill Accessories,GF-ACC-22,2025-04-12,39,1166.1,583.44,41,0
+512,Central,Dallas Pro,Grills,Grill Accessories,GF-ACC-22,2025-04-19,46,1375.4,688.16,96,160
+512,Central,Dallas Pro,Grills,Grill Accessories,GF-ACC-22,2025-04-26,45,1345.5,673.2,46,0
+512,Central,Dallas Pro,Grills,Grill Accessories,GF-ACC-22,2025-05-03,42,1255.8,628.32,96,160
+512,Central,Dallas Pro,Outdoor Power,Battery Mowers,OP-BM-21,2025-03-08,3,1497.0,1107.0,6,10
+512,Central,Dallas Pro,Outdoor Power,Battery Mowers,OP-BM-21,2025-03-15,5,2495.0,1845.0,7,10
+512,Central,Dallas Pro,Outdoor Power,Battery Mowers,OP-BM-21,2025-03-22,7,3493.0,2583.0,10,0
+512,Central,Dallas Pro,Outdoor Power,Battery Mowers,OP-BM-21,2025-03-29,7,3493.0,2583.0,15,0
+512,Central,Dallas Pro,Outdoor Power,Battery Mowers,OP-BM-21,2025-04-05,7,3493.0,2583.0,9,0
+512,Central,Dallas Pro,Outdoor Power,Battery Mowers,OP-BM-21,2025-04-12,8,3992.0,2952.0,11,10
+512,Central,Dallas Pro,Outdoor Power,Battery Mowers,OP-BM-21,2025-04-19,9,4491.0,3321.0,16,20
+512,Central,Dallas Pro,Outdoor Power,Battery Mowers,OP-BM-21,2025-04-26,11,5489.0,4059.0,25,10
+512,Central,Dallas Pro,Outdoor Power,Battery Mowers,OP-BM-21,2025-05-03,9,4491.0,3321.0,12,20
+512,Central,Dallas Pro,Patio,Dining Sets,PC-2200,2025-03-08,2,1198.0,802.0,2,0
+512,Central,Dallas Pro,Patio,Dining Sets,PC-2200,2025-03-15,1,599.0,401.0,1,16
+512,Central,Dallas Pro,Patio,Dining Sets,PC-2200,2025-03-22,2,1198.0,802.0,4,16
+512,Central,Dallas Pro,Patio,Dining Sets,PC-2200,2025-03-29,3,1797.0,1203.0,4,8
+512,Central,Dallas Pro,Patio,Dining Sets,PC-2200,2025-04-05,3,1797.0,1203.0,7,16
+512,Central,Dallas Pro,Patio,Dining Sets,PC-2200,2025-04-12,3,1797.0,1203.0,6,0
+512,Central,Dallas Pro,Patio,Dining Sets,PC-2200,2025-04-19,4,2396.0,1604.0,10,0
+512,Central,Dallas Pro,Patio,Dining Sets,PC-2200,2025-04-26,4,2396.0,1604.0,4,16
+512,Central,Dallas Pro,Patio,Dining Sets,PC-2200,2025-05-03,3,1797.0,1203.0,6,16
+684,Midwest,Chicago South,Patio,Bistro Sets,PC-BIS-03,2025-03-08,3,599.97,389.97,5,0
+684,Midwest,Chicago South,Patio,Bistro Sets,PC-BIS-03,2025-03-15,5,999.95,649.95,7,36
+684,Midwest,Chicago South,Patio,Bistro Sets,PC-BIS-03,2025-03-22,6,1199.94,779.94,10,36
+684,Midwest,Chicago South,Patio,Bistro Sets,PC-BIS-03,2025-03-29,7,1399.93,909.93,15,36
+684,Midwest,Chicago South,Patio,Bistro Sets,PC-BIS-03,2025-04-05,8,1599.92,1039.92,15,36
+684,Midwest,Chicago South,Patio,Bistro Sets,PC-BIS-03,2025-04-12,11,2199.89,1429.89,17,36
+684,Midwest,Chicago South,Patio,Bistro Sets,PC-BIS-03,2025-04-19,8,1599.92,1039.92,19,0
+684,Midwest,Chicago South,Patio,Bistro Sets,PC-BIS-03,2025-04-26,9,1799.91,1169.91,21,0
+684,Midwest,Chicago South,Patio,Bistro Sets,PC-BIS-03,2025-05-03,9,1799.91,1169.91,11,36
+684,Midwest,Chicago South,Live Goods,Planters,EG-PL-12,2025-03-08,15,374.85,202.5,30,120
+684,Midwest,Chicago South,Live Goods,Planters,EG-PL-12,2025-03-15,18,449.82,243.0,39,60
+684,Midwest,Chicago South,Live Goods,Planters,EG-PL-12,2025-03-22,19,474.81,256.5,37,0
+684,Midwest,Chicago South,Live Goods,Planters,EG-PL-12,2025-03-29,24,599.76,324.0,54,0
+684,Midwest,Chicago South,Live Goods,Planters,EG-PL-12,2025-04-05,29,724.71,391.5,48,0
+684,Midwest,Chicago South,Live Goods,Planters,EG-PL-12,2025-04-12,39,974.61,526.5,75,60
+684,Midwest,Chicago South,Live Goods,Planters,EG-PL-12,2025-04-19,38,949.62,513.0,68,0
+684,Midwest,Chicago South,Live Goods,Planters,EG-PL-12,2025-04-26,39,974.61,526.5,52,60
+684,Midwest,Chicago South,Live Goods,Planters,EG-PL-12,2025-05-03,31,774.69,418.5,73,60
+684,Midwest,Chicago South,Live Goods,Planters,EG-PL-18,2025-03-08,9,449.91,251.91,20,44
+684,Midwest,Chicago South,Live Goods,Planters,EG-PL-18,2025-03-15,14,699.86,391.86,28,88
+684,Midwest,Chicago South,Live Goods,Planters,EG-PL-18,2025-03-22,15,749.85,419.85,34,44
+684,Midwest,Chicago South,Live Goods,Planters,EG-PL-18,2025-03-29,18,899.82,503.82,27,44
+684,Midwest,Chicago South,Live Goods,Planters,EG-PL-18,2025-04-05,19,949.81,531.81,44,44
+684,Midwest,Chicago South,Live Goods,Planters,EG-PL-18,2025-04-12,21,1049.79,587.79,34,88
+684,Midwest,Chicago South,Live Goods,Planters,EG-PL-18,2025-04-19,25,1249.75,699.75,47,88
+684,Midwest,Chicago South,Live Goods,Planters,EG-PL-18,2025-04-26,28,1399.72,783.72,43,88
+684,Midwest,Chicago South,Live Goods,Planters,EG-PL-18,2025-05-03,20,999.8,559.8,32,0
+684,Midwest,Chicago South,Grills,Grill Accessories,GF-ACC-22,2025-03-08,13,388.7,194.48,30,160
+684,Midwest,Chicago South,Grills,Grill Accessories,GF-ACC-22,2025-03-15,24,717.6,359.04,58,160
+684,Midwest,Chicago South,Grills,Grill Accessories,GF-ACC-22,2025-03-22,20,598.0,299.2,49,160
+684,Midwest,Chicago South,Grills,Grill Accessories,GF-ACC-22,2025-03-29,35,1046.5,523.6,75,80
+684,Midwest,Chicago South,Grills,Grill Accessories,GF-ACC-22,2025-04-05,36,1076.4,538.56,42,0
+684,Midwest,Chicago South,Grills,Grill Accessories,GF-ACC-22,2025-04-12,39,1166.1,583.44,56,0
+684,Midwest,Chicago South,Grills,Grill Accessories,GF-ACC-22,2025-04-19,38,1136.2,568.48,90,160
+684,Midwest,Chicago South,Grills,Grill Accessories,GF-ACC-22,2025-04-26,34,1016.6,508.64,60,80
+684,Midwest,Chicago South,Grills,Grill Accessories,GF-ACC-22,2025-05-03,38,1136.2,568.48,94,160
+684,Midwest,Chicago South,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-08,77,615.23,430.43,182,0
+684,Midwest,Chicago South,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-15,82,655.18,458.38,191,480
+684,Midwest,Chicago South,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-22,77,615.23,430.43,131,0
+684,Midwest,Chicago South,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-29,132,1054.68,737.88,133,480
+684,Midwest,Chicago South,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-05,121,966.79,676.39,210,240
+684,Midwest,Chicago South,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-12,146,1166.54,816.14,216,0
+684,Midwest,Chicago South,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-19,166,1326.34,927.94,404,240
+684,Midwest,Chicago South,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-26,167,1334.33,933.53,358,0
+684,Midwest,Chicago South,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-05-03,143,1142.57,799.37,175,0
+736,West,Denver Metro,Patio,Bistro Sets,PC-BIS-03,2025-03-08,4,799.96,519.96,4,18
+736,West,Denver Metro,Patio,Bistro Sets,PC-BIS-03,2025-03-15,4,799.96,519.96,8,0
+736,West,Denver Metro,Patio,Bistro Sets,PC-BIS-03,2025-03-22,5,999.95,649.95,10,36
+736,West,Denver Metro,Patio,Bistro Sets,PC-BIS-03,2025-03-29,6,1199.94,779.94,13,18
+736,West,Denver Metro,Patio,Bistro Sets,PC-BIS-03,2025-04-05,7,1399.93,909.93,16,18
+736,West,Denver Metro,Patio,Bistro Sets,PC-BIS-03,2025-04-12,10,1999.9,1299.9,13,18
+736,West,Denver Metro,Patio,Bistro Sets,PC-BIS-03,2025-04-19,8,1599.92,1039.92,9,0
+736,West,Denver Metro,Patio,Bistro Sets,PC-BIS-03,2025-04-26,11,2199.89,1429.89,17,0
+736,West,Denver Metro,Patio,Bistro Sets,PC-BIS-03,2025-05-03,9,1799.91,1169.91,11,36
+736,West,Denver Metro,Live Goods,Planters,EG-PL-12,2025-03-08,21,524.79,283.5,42,120
+736,West,Denver Metro,Live Goods,Planters,EG-PL-12,2025-03-15,22,549.78,297.0,36,60
+736,West,Denver Metro,Live Goods,Planters,EG-PL-12,2025-03-22,29,724.71,391.5,38,60
+736,West,Denver Metro,Live Goods,Planters,EG-PL-12,2025-03-29,30,749.7,405.0,47,60
+736,West,Denver Metro,Live Goods,Planters,EG-PL-12,2025-04-05,39,974.61,526.5,76,120
+736,West,Denver Metro,Live Goods,Planters,EG-PL-12,2025-04-12,48,1199.52,648.0,99,120
+736,West,Denver Metro,Live Goods,Planters,EG-PL-12,2025-04-19,41,1024.59,553.5,50,60
+736,West,Denver Metro,Live Goods,Planters,EG-PL-12,2025-04-26,43,1074.57,580.5,69,60
+736,West,Denver Metro,Live Goods,Planters,EG-PL-12,2025-05-03,47,1174.53,634.5,71,120
+736,West,Denver Metro,Live Goods,Planters,EG-PL-18,2025-03-08,12,599.88,335.88,22,88
+736,West,Denver Metro,Live Goods,Planters,EG-PL-18,2025-03-15,13,649.87,363.87,22,88
+736,West,Denver Metro,Live Goods,Planters,EG-PL-18,2025-03-22,14,699.86,391.86,17,0
+736,West,Denver Metro,Live Goods,Planters,EG-PL-18,2025-03-29,20,999.8,559.8,40,44
+736,West,Denver Metro,Live Goods,Planters,EG-PL-18,2025-04-05,24,1199.76,671.76,49,0
+736,West,Denver Metro,Live Goods,Planters,EG-PL-18,2025-04-12,25,1249.75,699.75,45,88
+736,West,Denver Metro,Live Goods,Planters,EG-PL-18,2025-04-19,36,1799.64,1007.64,65,0
+736,West,Denver Metro,Live Goods,Planters,EG-PL-18,2025-04-26,34,1699.66,951.66,69,88
+736,West,Denver Metro,Live Goods,Planters,EG-PL-18,2025-05-03,32,1599.68,895.68,66,44
+736,West,Denver Metro,Grills,Grill Accessories,GF-ACC-22,2025-03-08,20,598.0,299.2,22,0
+736,West,Denver Metro,Grills,Grill Accessories,GF-ACC-22,2025-03-15,24,717.6,359.04,35,160
+736,West,Denver Metro,Grills,Grill Accessories,GF-ACC-22,2025-03-22,26,777.4,388.96,59,80
+736,West,Denver Metro,Grills,Grill Accessories,GF-ACC-22,2025-03-29,33,986.7,493.68,61,160
+736,West,Denver Metro,Grills,Grill Accessories,GF-ACC-22,2025-04-05,48,1435.2,718.08,112,160
+736,West,Denver Metro,Grills,Grill Accessories,GF-ACC-22,2025-04-12,40,1196.0,598.4,42,160
+736,West,Denver Metro,Grills,Grill Accessories,GF-ACC-22,2025-04-19,60,1794.0,897.6,112,80
+736,West,Denver Metro,Grills,Grill Accessories,GF-ACC-22,2025-04-26,50,1495.0,748.0,77,80
+736,West,Denver Metro,Grills,Grill Accessories,GF-ACC-22,2025-05-03,45,1345.5,673.2,97,0
+736,West,Denver Metro,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-08,50,399.5,279.5,86,480
+736,West,Denver Metro,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-15,59,471.41,329.81,145,240
+736,West,Denver Metro,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-22,74,591.26,413.66,119,240
+736,West,Denver Metro,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-29,86,687.14,480.74,199,240
+736,West,Denver Metro,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-05,88,703.12,491.92,181,0
+736,West,Denver Metro,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-12,124,990.76,693.16,273,0
+736,West,Denver Metro,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-19,133,1062.67,743.47,153,0
+736,West,Denver Metro,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-26,145,1158.55,810.55,307,480
+736,West,Denver Metro,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-05-03,97,775.03,542.23,106,0
+802,Southeast,Charlotte South,Patio,Conversation Sets,PC-4401,2025-03-08,4,3196.0,2076.0,5,12
+802,Southeast,Charlotte South,Patio,Conversation Sets,PC-4401,2025-03-15,5,3995.0,2595.0,7,24
+802,Southeast,Charlotte South,Patio,Conversation Sets,PC-4401,2025-03-22,5,3995.0,2595.0,7,24
+802,Southeast,Charlotte South,Patio,Conversation Sets,PC-4401,2025-03-29,6,4794.0,3114.0,10,12
+802,Southeast,Charlotte South,Patio,Conversation Sets,PC-4401,2025-04-05,9,7191.0,4671.0,15,12
+802,Southeast,Charlotte South,Patio,Conversation Sets,PC-4401,2025-04-12,9,7191.0,4671.0,17,24
+802,Southeast,Charlotte South,Patio,Conversation Sets,PC-4401,2025-04-19,10,7990.0,5190.0,24,12
+802,Southeast,Charlotte South,Patio,Conversation Sets,PC-4401,2025-04-26,9,7191.0,4671.0,13,0
+802,Southeast,Charlotte South,Patio,Conversation Sets,PC-4401,2025-05-03,10,7990.0,5190.0,11,12
+802,Southeast,Charlotte South,Patio,Dining Sets,PC-2200,2025-03-08,3,1797.0,1203.0,6,0
+802,Southeast,Charlotte South,Patio,Dining Sets,PC-2200,2025-03-15,3,1797.0,1203.0,4,16
+802,Southeast,Charlotte South,Patio,Dining Sets,PC-2200,2025-03-22,3,1797.0,1203.0,4,16
+802,Southeast,Charlotte South,Patio,Dining Sets,PC-2200,2025-03-29,4,2396.0,1604.0,5,16
+802,Southeast,Charlotte South,Patio,Dining Sets,PC-2200,2025-04-05,4,2396.0,1604.0,8,16
+802,Southeast,Charlotte South,Patio,Dining Sets,PC-2200,2025-04-12,4,2396.0,1604.0,5,16
+802,Southeast,Charlotte South,Patio,Dining Sets,PC-2200,2025-04-19,5,2995.0,2005.0,9,8
+802,Southeast,Charlotte South,Patio,Dining Sets,PC-2200,2025-04-26,6,3594.0,2406.0,9,16
+802,Southeast,Charlotte South,Patio,Dining Sets,PC-2200,2025-05-03,4,2396.0,1604.0,8,16
+802,Southeast,Charlotte South,Grills,Gas Grills,GF-3100,2025-03-08,5,2495.0,1745.0,11,20
+802,Southeast,Charlotte South,Grills,Gas Grills,GF-3100,2025-03-15,7,3493.0,2443.0,14,0
+802,Southeast,Charlotte South,Grills,Gas Grills,GF-3100,2025-03-22,9,4491.0,3141.0,14,40
+802,Southeast,Charlotte South,Grills,Gas Grills,GF-3100,2025-03-29,11,5489.0,3839.0,27,20
+802,Southeast,Charlotte South,Grills,Gas Grills,GF-3100,2025-04-05,14,6986.0,4886.0,31,0
+802,Southeast,Charlotte South,Grills,Gas Grills,GF-3100,2025-04-12,12,5988.0,4188.0,14,20
+802,Southeast,Charlotte South,Grills,Gas Grills,GF-3100,2025-04-19,15,7485.0,5235.0,23,40
+802,Southeast,Charlotte South,Grills,Gas Grills,GF-3100,2025-04-26,14,6986.0,4886.0,21,20
+802,Southeast,Charlotte South,Grills,Gas Grills,GF-3100,2025-05-03,14,6986.0,4886.0,26,0
+802,Southeast,Charlotte South,Grills,Grill Accessories,GF-ACC-22,2025-03-08,29,867.1,433.84,37,80
+802,Southeast,Charlotte South,Grills,Grill Accessories,GF-ACC-22,2025-03-15,29,867.1,433.84,31,0
+802,Southeast,Charlotte South,Grills,Grill Accessories,GF-ACC-22,2025-03-22,37,1106.3,553.52,46,0
+802,Southeast,Charlotte South,Grills,Grill Accessories,GF-ACC-22,2025-03-29,51,1524.9,762.96,85,80
+802,Southeast,Charlotte South,Grills,Grill Accessories,GF-ACC-22,2025-04-05,52,1554.8,777.92,65,160
+802,Southeast,Charlotte South,Grills,Grill Accessories,GF-ACC-22,2025-04-12,57,1704.3,852.72,115,80
+802,Southeast,Charlotte South,Grills,Grill Accessories,GF-ACC-22,2025-04-19,68,2033.2,1017.28,131,0
+802,Southeast,Charlotte South,Grills,Grill Accessories,GF-ACC-22,2025-04-26,59,1764.1,882.64,138,80
+802,Southeast,Charlotte South,Grills,Grill Accessories,GF-ACC-22,2025-05-03,57,1704.3,852.72,122,80
+802,Southeast,Charlotte South,Live Goods,Planters,EG-PL-18,2025-03-08,12,599.88,335.88,21,88
+802,Southeast,Charlotte South,Live Goods,Planters,EG-PL-18,2025-03-15,14,699.86,391.86,34,0
+802,Southeast,Charlotte South,Live Goods,Planters,EG-PL-18,2025-03-22,21,1049.79,587.79,29,88
+802,Southeast,Charlotte South,Live Goods,Planters,EG-PL-18,2025-03-29,25,1249.75,699.75,35,88
+802,Southeast,Charlotte South,Live Goods,Planters,EG-PL-18,2025-04-05,27,1349.73,755.73,30,44
+802,Southeast,Charlotte South,Live Goods,Planters,EG-PL-18,2025-04-12,33,1649.67,923.67,57,44
+802,Southeast,Charlotte South,Live Goods,Planters,EG-PL-18,2025-04-19,32,1599.68,895.68,36,88
+802,Southeast,Charlotte South,Live Goods,Planters,EG-PL-18,2025-04-26,30,1499.7,839.7,47,0
+802,Southeast,Charlotte South,Live Goods,Planters,EG-PL-18,2025-05-03,25,1249.75,699.75,43,0
+802,Southeast,Charlotte South,Live Goods,Planters,EG-PL-12,2025-03-08,18,449.82,243.0,31,120
+802,Southeast,Charlotte South,Live Goods,Planters,EG-PL-12,2025-03-15,26,649.74,351.0,57,60
+802,Southeast,Charlotte South,Live Goods,Planters,EG-PL-12,2025-03-22,30,749.7,405.0,65,0
+802,Southeast,Charlotte South,Live Goods,Planters,EG-PL-12,2025-03-29,27,674.73,364.5,57,60
+802,Southeast,Charlotte South,Live Goods,Planters,EG-PL-12,2025-04-05,34,849.66,459.0,48,120
+802,Southeast,Charlotte South,Live Goods,Planters,EG-PL-12,2025-04-12,44,1099.56,594.0,52,60
+802,Southeast,Charlotte South,Live Goods,Planters,EG-PL-12,2025-04-19,50,1249.5,675.0,87,120
+802,Southeast,Charlotte South,Live Goods,Planters,EG-PL-12,2025-04-26,53,1324.47,715.5,71,60
+802,Southeast,Charlotte South,Live Goods,Planters,EG-PL-12,2025-05-03,45,1124.55,607.5,51,0
+802,Southeast,Charlotte South,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-08,58,463.42,324.22,107,0
+802,Southeast,Charlotte South,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-15,98,783.02,547.82,202,480
+802,Southeast,Charlotte South,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-22,84,671.16,469.56,167,0
+802,Southeast,Charlotte South,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-29,118,942.82,659.62,233,240
+802,Southeast,Charlotte South,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-05,157,1254.43,877.63,314,240
+802,Southeast,Charlotte South,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-12,126,1006.74,704.34,278,240
+802,Southeast,Charlotte South,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-19,153,1222.47,855.27,279,480
+802,Southeast,Charlotte South,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-26,178,1422.22,995.02,384,480
+802,Southeast,Charlotte South,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-05-03,164,1310.36,916.76,395,240
+802,Southeast,Charlotte South,Patio,Umbrellas,SP-UM-09,2025-03-08,12,1438.8,840.0,17,64
+802,Southeast,Charlotte South,Patio,Umbrellas,SP-UM-09,2025-03-15,14,1678.6,980.0,14,32
+802,Southeast,Charlotte South,Patio,Umbrellas,SP-UM-09,2025-03-22,19,2278.1,1330.0,26,0
+802,Southeast,Charlotte South,Patio,Umbrellas,SP-UM-09,2025-03-29,21,2517.9,1470.0,36,0
+802,Southeast,Charlotte South,Patio,Umbrellas,SP-UM-09,2025-04-05,27,3237.3,1890.0,54,64
+802,Southeast,Charlotte South,Patio,Umbrellas,SP-UM-09,2025-04-12,22,2637.8,1540.0,44,0
+802,Southeast,Charlotte South,Patio,Umbrellas,SP-UM-09,2025-04-19,32,3836.8,2240.0,56,0
+802,Southeast,Charlotte South,Patio,Umbrellas,SP-UM-09,2025-04-26,25,2997.5,1750.0,40,0
+802,Southeast,Charlotte South,Patio,Umbrellas,SP-UM-09,2025-05-03,26,3117.4,1820.0,64,32
+915,Northeast,New Jersey Shore,Patio,Dining Sets,PC-2200,2025-03-08,1,599.0,401.0,2,8
+915,Northeast,New Jersey Shore,Patio,Dining Sets,PC-2200,2025-03-15,1,599.0,401.0,2,8
+915,Northeast,New Jersey Shore,Patio,Dining Sets,PC-2200,2025-03-22,2,1198.0,802.0,3,16
+915,Northeast,New Jersey Shore,Patio,Dining Sets,PC-2200,2025-03-29,2,1198.0,802.0,4,0
+915,Northeast,New Jersey Shore,Patio,Dining Sets,PC-2200,2025-04-05,5,2995.0,2005.0,9,8
+915,Northeast,New Jersey Shore,Patio,Dining Sets,PC-2200,2025-04-12,5,2995.0,2005.0,7,0
+915,Northeast,New Jersey Shore,Patio,Dining Sets,PC-2200,2025-04-19,6,3594.0,2406.0,14,16
+915,Northeast,New Jersey Shore,Patio,Dining Sets,PC-2200,2025-04-26,8,4792.0,3208.0,9,0
+915,Northeast,New Jersey Shore,Patio,Dining Sets,PC-2200,2025-05-03,8,4792.0,3208.0,13,16
+915,Northeast,New Jersey Shore,Grills,Gas Grills,GF-3100,2025-03-08,6,2994.0,2094.0,14,20
+915,Northeast,New Jersey Shore,Grills,Gas Grills,GF-3100,2025-03-15,5,2495.0,1745.0,7,20
+915,Northeast,New Jersey Shore,Grills,Gas Grills,GF-3100,2025-03-22,7,3493.0,2443.0,10,0
+915,Northeast,New Jersey Shore,Grills,Gas Grills,GF-3100,2025-03-29,8,3992.0,2792.0,10,40
+915,Northeast,New Jersey Shore,Grills,Gas Grills,GF-3100,2025-04-05,8,3992.0,2792.0,9,0
+915,Northeast,New Jersey Shore,Grills,Gas Grills,GF-3100,2025-04-12,12,5988.0,4188.0,16,0
+915,Northeast,New Jersey Shore,Grills,Gas Grills,GF-3100,2025-04-19,11,5489.0,3839.0,22,20
+915,Northeast,New Jersey Shore,Grills,Gas Grills,GF-3100,2025-04-26,9,4491.0,3141.0,17,20
+915,Northeast,New Jersey Shore,Grills,Gas Grills,GF-3100,2025-05-03,11,5489.0,3839.0,13,20
+915,Northeast,New Jersey Shore,Grills,Grill Accessories,GF-ACC-22,2025-03-08,16,478.4,239.36,17,160
+915,Northeast,New Jersey Shore,Grills,Grill Accessories,GF-ACC-22,2025-03-15,18,538.2,269.28,21,80
+915,Northeast,New Jersey Shore,Grills,Grill Accessories,GF-ACC-22,2025-03-22,23,687.7,344.08,26,160
+915,Northeast,New Jersey Shore,Grills,Grill Accessories,GF-ACC-22,2025-03-29,28,837.2,418.88,63,0
+915,Northeast,New Jersey Shore,Grills,Grill Accessories,GF-ACC-22,2025-04-05,42,1255.8,628.32,70,80
+915,Northeast,New Jersey Shore,Grills,Grill Accessories,GF-ACC-22,2025-04-12,40,1196.0,598.4,42,80
+915,Northeast,New Jersey Shore,Grills,Grill Accessories,GF-ACC-22,2025-04-19,38,1136.2,568.48,42,80
+915,Northeast,New Jersey Shore,Grills,Grill Accessories,GF-ACC-22,2025-04-26,50,1495.0,748.0,74,80
+915,Northeast,New Jersey Shore,Grills,Grill Accessories,GF-ACC-22,2025-05-03,32,956.8,478.72,50,80
+915,Northeast,New Jersey Shore,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-08,45,359.55,251.55,67,0
+915,Northeast,New Jersey Shore,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-15,72,575.28,402.48,139,480
+915,Northeast,New Jersey Shore,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-22,66,527.34,368.94,149,0
+915,Northeast,New Jersey Shore,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-29,88,703.12,491.92,205,0
+915,Northeast,New Jersey Shore,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-05,92,735.08,514.28,187,0
+915,Northeast,New Jersey Shore,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-12,115,918.85,642.85,275,480
+915,Northeast,New Jersey Shore,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-19,148,1182.52,827.32,235,0
+915,Northeast,New Jersey Shore,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-26,121,966.79,676.39,178,240
+915,Northeast,New Jersey Shore,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-05-03,86,687.14,480.74,91,480
+915,Northeast,New Jersey Shore,Soil & Mulch,Bagged Soil,TS-MULCH-2CF,2025-03-08,118,411.82,283.2,232,0
+915,Northeast,New Jersey Shore,Soil & Mulch,Bagged Soil,TS-MULCH-2CF,2025-03-15,145,506.05,348.0,151,1200
+915,Northeast,New Jersey Shore,Soil & Mulch,Bagged Soil,TS-MULCH-2CF,2025-03-22,215,750.35,516.0,410,1200
+915,Northeast,New Jersey Shore,Soil & Mulch,Bagged Soil,TS-MULCH-2CF,2025-03-29,233,813.17,559.2,293,600
+915,Northeast,New Jersey Shore,Soil & Mulch,Bagged Soil,TS-MULCH-2CF,2025-04-05,224,781.76,537.6,234,1200
+915,Northeast,New Jersey Shore,Soil & Mulch,Bagged Soil,TS-MULCH-2CF,2025-04-12,247,862.03,592.8,437,0
+915,Northeast,New Jersey Shore,Soil & Mulch,Bagged Soil,TS-MULCH-2CF,2025-04-19,332,1158.68,796.8,335,0
+915,Northeast,New Jersey Shore,Soil & Mulch,Bagged Soil,TS-MULCH-2CF,2025-04-26,292,1019.08,700.8,657,600
+915,Northeast,New Jersey Shore,Soil & Mulch,Bagged Soil,TS-MULCH-2CF,2025-05-03,289,1008.61,693.6,407,1200
+915,Northeast,New Jersey Shore,Live Goods,Planters,EG-PL-18,2025-03-08,9,449.91,251.91,11,0
+915,Northeast,New Jersey Shore,Live Goods,Planters,EG-PL-18,2025-03-15,12,599.88,335.88,23,44
+915,Northeast,New Jersey Shore,Live Goods,Planters,EG-PL-18,2025-03-22,11,549.89,307.89,27,0
+915,Northeast,New Jersey Shore,Live Goods,Planters,EG-PL-18,2025-03-29,13,649.87,363.87,19,44
+915,Northeast,New Jersey Shore,Live Goods,Planters,EG-PL-18,2025-04-05,18,899.82,503.82,22,44
+915,Northeast,New Jersey Shore,Live Goods,Planters,EG-PL-18,2025-04-12,22,1099.78,615.78,35,88
+915,Northeast,New Jersey Shore,Live Goods,Planters,EG-PL-18,2025-04-19,26,1299.74,727.74,56,44
+915,Northeast,New Jersey Shore,Live Goods,Planters,EG-PL-18,2025-04-26,24,1199.76,671.76,59,88
+915,Northeast,New Jersey Shore,Live Goods,Planters,EG-PL-18,2025-05-03,15,749.85,419.85,33,0
+1044,West,San Diego Inland,Patio,Conversation Sets,PC-4401,2025-03-08,5,3995.0,2595.0,6,12
+1044,West,San Diego Inland,Patio,Conversation Sets,PC-4401,2025-03-15,7,5593.0,3633.0,14,24
+1044,West,San Diego Inland,Patio,Conversation Sets,PC-4401,2025-03-22,6,4794.0,3114.0,15,0
+1044,West,San Diego Inland,Patio,Conversation Sets,PC-4401,2025-03-29,7,5593.0,3633.0,12,24
+1044,West,San Diego Inland,Patio,Conversation Sets,PC-4401,2025-04-05,11,8789.0,5709.0,18,24
+1044,West,San Diego Inland,Patio,Conversation Sets,PC-4401,2025-04-12,9,7191.0,4671.0,12,24
+1044,West,San Diego Inland,Patio,Conversation Sets,PC-4401,2025-04-19,11,8789.0,5709.0,14,0
+1044,West,San Diego Inland,Patio,Conversation Sets,PC-4401,2025-04-26,10,7990.0,5190.0,14,0
+1044,West,San Diego Inland,Patio,Conversation Sets,PC-4401,2025-05-03,11,8789.0,5709.0,11,12
+1044,West,San Diego Inland,Patio,Dining Sets,PC-2200,2025-03-08,3,1797.0,1203.0,4,0
+1044,West,San Diego Inland,Patio,Dining Sets,PC-2200,2025-03-15,3,1797.0,1203.0,3,16
+1044,West,San Diego Inland,Patio,Dining Sets,PC-2200,2025-03-22,4,2396.0,1604.0,5,0
+1044,West,San Diego Inland,Patio,Dining Sets,PC-2200,2025-03-29,5,2995.0,2005.0,11,16
+1044,West,San Diego Inland,Patio,Dining Sets,PC-2200,2025-04-05,5,2995.0,2005.0,12,0
+1044,West,San Diego Inland,Patio,Dining Sets,PC-2200,2025-04-12,5,2995.0,2005.0,11,8
+1044,West,San Diego Inland,Patio,Dining Sets,PC-2200,2025-04-19,7,4193.0,2807.0,11,0
+1044,West,San Diego Inland,Patio,Dining Sets,PC-2200,2025-04-26,6,3594.0,2406.0,7,16
+1044,West,San Diego Inland,Patio,Dining Sets,PC-2200,2025-05-03,6,3594.0,2406.0,14,16
+1044,West,San Diego Inland,Patio,Umbrellas,SP-UM-09,2025-03-08,16,1918.4,1120.0,31,64
+1044,West,San Diego Inland,Patio,Umbrellas,SP-UM-09,2025-03-15,13,1558.7,910.0,23,64
+1044,West,San Diego Inland,Patio,Umbrellas,SP-UM-09,2025-03-22,20,2398.0,1400.0,25,32
+1044,West,San Diego Inland,Patio,Umbrellas,SP-UM-09,2025-03-29,22,2637.8,1540.0,32,32
+1044,West,San Diego Inland,Patio,Umbrellas,SP-UM-09,2025-04-05,25,2997.5,1750.0,50,0
+1044,West,San Diego Inland,Patio,Umbrellas,SP-UM-09,2025-04-12,35,4196.5,2450.0,65,32
+1044,West,San Diego Inland,Patio,Umbrellas,SP-UM-09,2025-04-19,29,3477.1,2030.0,35,32
+1044,West,San Diego Inland,Patio,Umbrellas,SP-UM-09,2025-04-26,31,3716.9,2170.0,75,32
+1044,West,San Diego Inland,Patio,Umbrellas,SP-UM-09,2025-05-03,30,3597.0,2100.0,30,32
+1044,West,San Diego Inland,Grills,Gas Grills,GF-3100,2025-03-08,6,2994.0,2094.0,7,0
+1044,West,San Diego Inland,Grills,Gas Grills,GF-3100,2025-03-15,6,2994.0,2094.0,14,40
+1044,West,San Diego Inland,Grills,Gas Grills,GF-3100,2025-03-22,6,2994.0,2094.0,14,0
+1044,West,San Diego Inland,Grills,Gas Grills,GF-3100,2025-03-29,10,4990.0,3490.0,14,20
+1044,West,San Diego Inland,Grills,Gas Grills,GF-3100,2025-04-05,11,5489.0,3839.0,13,20
+1044,West,San Diego Inland,Grills,Gas Grills,GF-3100,2025-04-12,12,5988.0,4188.0,22,40
+1044,West,San Diego Inland,Grills,Gas Grills,GF-3100,2025-04-19,9,4491.0,3141.0,16,0
+1044,West,San Diego Inland,Grills,Gas Grills,GF-3100,2025-04-26,11,5489.0,3839.0,26,0
+1044,West,San Diego Inland,Grills,Gas Grills,GF-3100,2025-05-03,10,4990.0,3490.0,20,0
+1044,West,San Diego Inland,Grills,Grill Accessories,GF-ACC-22,2025-03-08,19,568.1,284.24,20,80
+1044,West,San Diego Inland,Grills,Grill Accessories,GF-ACC-22,2025-03-15,28,837.2,418.88,51,160
+1044,West,San Diego Inland,Grills,Grill Accessories,GF-ACC-22,2025-03-22,28,837.2,418.88,39,160
+1044,West,San Diego Inland,Grills,Grill Accessories,GF-ACC-22,2025-03-29,37,1106.3,553.52,69,0
+1044,West,San Diego Inland,Grills,Grill Accessories,GF-ACC-22,2025-04-05,39,1166.1,583.44,61,80
+1044,West,San Diego Inland,Grills,Grill Accessories,GF-ACC-22,2025-04-12,44,1315.6,658.24,108,0
+1044,West,San Diego Inland,Grills,Grill Accessories,GF-ACC-22,2025-04-19,52,1554.8,777.92,94,160
+1044,West,San Diego Inland,Grills,Grill Accessories,GF-ACC-22,2025-04-26,40,1196.0,598.4,87,160
+1044,West,San Diego Inland,Grills,Grill Accessories,GF-ACC-22,2025-05-03,42,1255.8,628.32,73,0
+1044,West,San Diego Inland,Live Goods,Planters,EG-PL-18,2025-03-08,16,799.84,447.84,29,44
+1044,West,San Diego Inland,Live Goods,Planters,EG-PL-18,2025-03-15,16,799.84,447.84,35,88
+1044,West,San Diego Inland,Live Goods,Planters,EG-PL-18,2025-03-22,24,1199.76,671.76,50,44
+1044,West,San Diego Inland,Live Goods,Planters,EG-PL-18,2025-03-29,22,1099.78,615.78,37,88
+1044,West,San Diego Inland,Live Goods,Planters,EG-PL-18,2025-04-05,25,1249.75,699.75,43,0
+1044,West,San Diego Inland,Live Goods,Planters,EG-PL-18,2025-04-12,30,1499.7,839.7,43,44
+1044,West,San Diego Inland,Live Goods,Planters,EG-PL-18,2025-04-19,38,1899.62,1063.62,68,0
+1044,West,San Diego Inland,Live Goods,Planters,EG-PL-18,2025-04-26,34,1699.66,951.66,58,44
+1044,West,San Diego Inland,Live Goods,Planters,EG-PL-18,2025-05-03,37,1849.63,1035.63,74,44
+1044,West,San Diego Inland,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-08,70,559.3,391.3,138,0
+1044,West,San Diego Inland,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-15,60,479.4,335.4,69,240
+1044,West,San Diego Inland,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-22,87,695.13,486.33,191,0
+1044,West,San Diego Inland,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-03-29,104,830.96,581.36,140,240
+1044,West,San Diego Inland,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-05,96,767.04,536.64,127,0
+1044,West,San Diego Inland,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-12,135,1078.65,754.65,266,240
+1044,West,San Diego Inland,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-19,124,990.76,693.16,275,480
+1044,West,San Diego Inland,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-04-26,112,894.88,626.08,113,480
+1044,West,San Diego Inland,Soil & Mulch,Bagged Soil,TS-SOIL-40,2025-05-03,126,1006.74,704.34,233,240

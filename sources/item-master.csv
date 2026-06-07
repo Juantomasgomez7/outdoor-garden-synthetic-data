@@ -1,0 +1,13 @@
+sku,item_description,vendor,class,subclass,retail_price,cost,status,launch_date,end_date,map_price
+PC-4401,PatioCraft Ridgeview 4-Piece Conversation Set,PatioCraft,Patio,Conversation Sets,799.00,519.00,Active,2026-02-15,,749.00
+PC4401,PatioCraft Ridgeview 4pc Conversation Set,PatioCraft,Patio,Conversation Sets,799.00,519.00,Duplicate Alias,2026-02-15,,749.00
+PC-2200,PatioCraft Brookline 6-Person Dining Set,PatioCraft,Patio,Dining Sets,599.00,401.00,Active,2026-02-01,,579.00
+PC-BIS-03,PatioCraft Urban Fold Bistro Set,PatioCraft,Patio,Bistro Sets,199.99,129.99,Active,2026-01-20,,189.99
+GF-3100,GrillForge EmberPro 3-Burner Gas Grill,GrillForge,Grills,Gas Grills,499.00,349.00,Active,2026-02-10,,479.00
+GF-ACC-22,GrillForge Tool Set and Cover Bundle,GrillForge,Grills,Grill Accessories,29.90,14.96,Active,2026-02-10,,24.99
+EG-PL-18,Evergrow Living 18 Inch Resin Planter,Evergrow Living,Live Goods,Planters,49.99,27.99,Active,2026-01-10,,44.99
+EG-PL-12,Evergrow Living 12 Inch Patio Planter,Evergrow Living,Live Goods,Planters,24.99,13.50,Active,2026-01-10,,22.99
+TS-SOIL-40,TerraSeed Premium Garden Soil 40 lb,TerraSeed,Soil & Mulch,Bagged Soil,7.99,5.59,Active,2026-02-20,,7.49
+TS-MULCH-2CF,TerraSeed Cedar Mulch 2 cu ft,TerraSeed,Soil & Mulch,Bagged Soil,3.49,2.40,Seasonal,2026-02-20,2026-07-31,3.49
+SP-UM-09,ShadePeak 9 ft Market Umbrella,ShadePeak,Patio,Umbrellas,119.90,70.00,Active,2026-01-25,,109.00
+OP-BM-21,OutdoorPro 21 Inch Battery Mower,OutdoorPro,Outdoor Power,Battery Mowers,499.00,369.00,Test,2026-03-01,,479.00
